@@ -1,0 +1,22 @@
+{
+  "entries": [
+    {
+      "path": "../.agents/skills",
+      "include_only": [
+        "project-architect",
+        "folder-organizer",
+        "ui-standards",
+        "cf-worker-d1",
+        "code-review",
+        "simplify-code",
+        "perf-opt",
+        "security-audit",
+        "diff-review",
+        "react-patterns",
+        "react-perf",
+        "react-transitions",
+        "web-ui-audit"
+      ]
+    }
+  ]
+}
