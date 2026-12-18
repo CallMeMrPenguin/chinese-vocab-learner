@@ -22,7 +22,7 @@ Vietnamese-edition, local-first Chinese vocabulary learning web app (HSK decks a
 - `wrangler.toml`, `schema.sql`, `PROJECT_SPECIFICATION.md` — Worker bindings, D1 schema, and peer-reviewed cognitive learning spec.
 
 ## 3. Skill & Rule Governance
-- **Allowed (General)**: `project-architect`, `folder-organizer`, `code-review`, `simplify-code`, `perf-opt`, `security-audit`, `diff-review`
+- **Allowed (General)**: `project-architect`, `folder-organizer`, `info-extraction`, `code-review`, `simplify-code`, `perf-opt`, `security-audit`, `diff-review`
 - **Allowed (Stack / Domain)**: `ui-standards`, `cf-worker-d1`, `react-patterns`, `react-perf`, `react-transitions`, `web-ui-audit`
 - **Disallowed**: `vercel-deploy` (hosted on Cloudflare Workers, not Vercel), `postgres-sql` (uses Dexie + Cloudflare D1 SQLite), `playwright-tool` (no persistent external login automation), `scroll-landing`, `humanize-prose`, `docx-pywin32-only`, `uln-docx-workflow`, `english-exam-pack-builder`, `wayground-quiz-workflow`.
 - **Shared Rule Overrides**:

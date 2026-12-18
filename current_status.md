@@ -1,6 +1,6 @@
 # Current Status - Chinese Vocab Learner
 
-- **Last Updated**: 2026-12-13
+- **Last Updated**: 2026-12-18
 - **Status**: Active
 - **Primary Stack**: Next.js `15.2.1` (static export `./out`), React `19`, TypeScript `5.8`, Tailwind CSS `4`, Dexie `4` (IndexedDB), `@tanstack/react-table` v8, `xlsx`, `jspdf`, Cloudflare Worker (`src/worker.ts`) + D1 SQLite (`chinese-vocab-db`)
 - **Launch / Port**: `py start.py` -> `http://localhost:3000`
@@ -76,6 +76,7 @@ Vietnamese-edition, local-first Chinese vocabulary learning web app built for HS
 - Explicitly commit and push `AGENTS.md`, `.agents/skills.json`, and `current_status.md` when ready.
 
 ## 7. Recent Change Log
+- 2026-12-18: Enabled shared `info-extraction` skill in `.agents/skills.json` and `AGENTS.md` (paired with universal `.agents/rules/file-size-limits.md`).
 - 2026-12-13: Aligned `AGENTS.md` with universal `git-auto-push.md` rule and prepared explicit commit/push of `AGENTS.md`, `.agents/skills.json`, and `current_status.md` to `origin main`.
 - 2026-12-12: Created initial `current_status.md` baseline from full codebase and git audit.
 - 2026-12-10: Added `AGENTS.md` and `.agents/skills.json` (13 allowed shared skills).
